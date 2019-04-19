@@ -24,7 +24,7 @@ import Strings from "./strings";
 
 ## Create the Component
 
-The 'Ribbon Button' component will create the ribbon link. A security group will be defined for this solution When clicked, the user's information will be pulled from the REST API and displayed in a modal dialog.
+The 'Ribbon Button' component will create the ribbon link. A security group will be queried to ensure the user belongs to it before we render the button. When clicked, the users in the group will be displayed in a modal dialog.
 
 ```
 /**
