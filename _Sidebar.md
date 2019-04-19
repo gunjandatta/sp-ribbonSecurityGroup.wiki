@@ -1,0 +1,8 @@
+- [[Create Project|Step 1]]
+- [[Configure Project|Step 2]]
+- [[Code Solution|Step 3]]
+    - [[Ribbon Button|Step 4]]
+    - [[Configuration File|Step 5]]
+    - [[Main Entry Point|Step 6]]
+- [[Build Solution|Step 7]]
+- [[Demo|Step 8]]
