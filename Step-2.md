@@ -52,7 +52,7 @@ module.exports = (env, argv) => {
     return {
         // Main project file
         entry: [
-            "./node_modules/gd-sprest-bs/dist/gd-sprest.min.js",
+            "./node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
             "./src/index.ts"
         ],
 
