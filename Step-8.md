@@ -33,9 +33,9 @@ _Note - If you are using IE, the 'Promise' library will need to be included. Ref
 
 [[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/installSolution.png|alt=install solution]]
 
-## View Ribbon Button
+## Ribbon Button
 
-After refreshing the page, the ```My Info``` ribbon link will be available.
+After refreshing the page, the ribbon link won't be displayed. Navigate to the security group we created, and ensure the current user is part of the group. Once the user is part of the group, the ribbon button will be displayed on the page.
 
 [[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/ribbonButton.png|alt=ribbon button]]
 
