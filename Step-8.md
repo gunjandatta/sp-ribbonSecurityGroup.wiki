@@ -39,9 +39,9 @@ After refreshing the page, the ribbon link won't be displayed. Navigate to the s
 
 [[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/ribbonButton.png|alt=ribbon button]]
 
-Clicking on the link will display a loading dialog, and then the user's information.
+Clicking on the button will display the users in the group.
 
-[[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/userInfo.png|alt=user information]]
+[[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/usersInGroup.png|alt=users in group]]
 
 ## Uninstall the solution
 
