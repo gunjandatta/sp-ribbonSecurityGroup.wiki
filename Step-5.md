@@ -27,6 +27,7 @@ export const Configuration = {
                 Name: "RibbonSecurityGroup",
                 Title: "Ribbon Security Group",
                 Description: "Displays a ribbon button, if the user belongs to the group",
+                Location: "ScriptLink",
                 ScriptSrc: "~site/siteassets/ribbonSecurityGroup.js",
                 Scope: 100000
             }]
