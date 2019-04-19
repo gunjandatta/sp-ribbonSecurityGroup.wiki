@@ -51,7 +51,16 @@ module.exports = (env, argv) => {
     // Return the configuration
     return {
         // Main project file
-        entry: "./src/index.ts",
+        entry: [
+            "./node_modules/gd-sprest-bs/dist/gd-sprest.min.js",
+            "./src/index.ts"
+        ],
+
+        // Ignore the gd-sprest libraries from the bundle
+        externals: {
+            "gd-sprest": "$REST",
+            "gd-sprest-bs": "$REST"
+        },
 
         // Output information
         output: {
