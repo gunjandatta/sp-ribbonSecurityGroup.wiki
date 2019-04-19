@@ -1,6 +1,6 @@
 # Custom SharePoint 2013/Online Ribbon Button
 
-This demo will give a step-by-step tutorial of creating a custom ribbon button.
+This demo will give a step-by-step tutorial of creating a custom ribbon button. The ribbon button will be displayed for users belonging to a SharePoint security group.
 
 ## Required Tools
 
