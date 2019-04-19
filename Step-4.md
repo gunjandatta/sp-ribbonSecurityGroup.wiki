@@ -17,7 +17,7 @@ export default {
 ## Import the libraries
 
 ```
-import { ContextInfo, Helper, Web } from "gd-sprest";
+import { ContextInfo, Helper, Types, Web } from "gd-sprest";
 import { Components } from "gd-sprest-bs";
 import Strings from "./strings";
 ```
@@ -31,7 +31,7 @@ The 'Ribbon Button' component will create the ribbon link. A security group will
  * Ribbon Button
  */
 export const RibbonButton = () => {
-    let _elUsers: Components.ITable = null;
+    let _users: Array<Types.SP.User> = null;
 
     // Method to determine if the current user belongs to the security group
     let isInSecurityGroup = (): PromiseLike<boolean> => {
@@ -55,16 +55,8 @@ export const RibbonButton = () => {
 
                 // See if the user is in the group
                 if (isInGroup) {
-                    // Render the table
-                    _elUsers = Components.Table({
-                        rows: users.results,
-                        columns: [
-                            {
-                                name: "Title",
-                                title: "Full Name"
-                            }
-                        ]
-                    });
+                    // Set the users
+                    _users = users.results;
 
                     // Resolve the request
                     resolve();
@@ -83,15 +75,33 @@ export const RibbonButton = () => {
             id: "GroupUsers",
             title: "Group Users",
             onClick: () => {
-                let el = null;
+                let el = document.createElement("div");
 
-                // See if the element exists
-                if (_elUsers) {
-                    // Set the element
-                    el = _elUsers.el;
+                // See if the users exist
+                if (_users) {
+                    // Render the table
+                    Components.Table({
+                        el,
+                        rows: _users,
+                        columns: [
+                            {
+                                name: "Id",
+                                title: "Item Id"
+                            },
+                            {
+                                name: "Title",
+                                title: "Full Name"
+                            },
+                            {
+                                name: "Email",
+                                title: "Email"
+                            }
+                        ]
+                    });
                 } else {
                     // Display a message
-                    el = Components.Alert({
+                    Components.Alert({
+                        el,
                         header: "Access Denied",
                         content: "You do not belong to the '" + Strings.SecurityGroupName + "' security group.",
                         type: Components.AlertTypes.Danger
@@ -101,7 +111,9 @@ export const RibbonButton = () => {
                 // Display the user's information in a modal dialog
                 Helper.SP.ModalDialog.showModalDialog({
                     title: "Security Group Users",
-                    html: el
+                    html: el,
+                    height: 350,
+                    width: 500
                 });
             }
         });
