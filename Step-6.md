@@ -14,7 +14,7 @@ import { RibbonButton } from "./ribbonBtn";
 
 ## Global Variable
 
-We will create a global variable for the configuration.
+We will create a global variable for the configuration. Since we are using a custom action, we'll want to add some code to wait for the "sp.js" core lib to be loaded.
 
 ```
 // Create a global variable to reference the configuration
