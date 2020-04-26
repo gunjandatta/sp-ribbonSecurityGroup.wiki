@@ -25,8 +25,8 @@ This will load our library and make the ```RibbonSecurityGroup``` global variabl
 Create the custom action by installing the solution. Afterwards, create the security group.
 
 ```
-RibbonSecurityGroup.CustomAction.install();
-RibbonSecurityGroup.AddSecurityGroup();
+RibbonSecurityGroup.Configuration.CustomAction.install();
+RibbonSecurityGroup.Configuration.AddSecurityGroup();
 ```
 
 _Note - If you are using IE, the 'Promise' library will need to be included. Reference the [webpack configuration](https://gunjandatta.github.io/dev/webpack) documentation for additional details._
