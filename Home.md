@@ -2,6 +2,10 @@
 
 This demo will give a step-by-step tutorial of creating a custom ribbon button. The ribbon button will be displayed for users belonging to a SharePoint security group.
 
+[[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/ribbonButton.png|alt=ribbon button]]
+
+[[https://github.com/gunjandatta/sp-ribbonSecurityGroup/blob/master/images/usersInGroup.png|alt=users in group]]
+
 ## Required Tools
 
 - [NodeJS](https://nodejs.org/en/)
