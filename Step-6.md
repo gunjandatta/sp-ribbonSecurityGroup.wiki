@@ -7,7 +7,7 @@ The main source file will create the global variable for this project.
 ## Import the Project Components
 
 ```
-import { Helper } from "gd-sprest";
+import { Helper } from "gd-sprest-bs";
 import { Configuration } from "./cfg";
 import { RibbonButton } from "./ribbonBtn";
 ```
